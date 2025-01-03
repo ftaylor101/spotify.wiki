@@ -47,7 +47,11 @@ End reasons:
 * NATURAL_END_OF_TRACK = Trackdone -> track_done
 * NOT_APPLICABLE, OTHER = Unknown -> unknown
 * PLAYBACK_MANUALLY_PAUSED = Endplay -> pause
-* 
+* PLAYBACK_SUSPENDED = Unexpected-exit -> suspended
+* SCRUB_BEGIN = nothing in spotify -> scrub_begin
+* SCRUB_END = nothing in spotify -> scrub_end
+* TRACK_SKIPPED_BACKWARDS = Backbtn -> back_button
+* TRACK_SKIPPED_FORWARDS = Fwdbtn -> forward_button
 
 
 1. Datetime [pandas datetime]
