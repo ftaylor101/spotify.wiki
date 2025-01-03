@@ -33,3 +33,16 @@ Spotify: Index(['ts', 'platform', 'ms_played', 'conn_country', 'ip_addr',
        'reason_end', 'shuffle', 'skipped', 'offline', 'offline_timestamp',
        'incognito_mode'],
       dtype='object')
+
+Datetime
+Day name
+Day number
+Month number
+Year
+Hour
+Artist
+Album name
+Song name
+Song and Artist name
+Genre
+Platform
