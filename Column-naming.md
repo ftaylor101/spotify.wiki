@@ -26,7 +26,6 @@ Apple columns: Index(['Album Name', 'Container Album Name', 'Device OS Name',
        'Favorite Date - Track'],
       dtype='object')
 
-Apple end reasons: EXITED_APPLICATION; FAILED_TO_LOAD; MANUALLY_SELECTED_PLAYBACK_OF_A_DIFF_ITEM; NATURAL_END_OF_TRACK; NOT_APPLICABLE; OTHER; PLAYBACK_MANUALLY_PAUSED; PLAYBACK_SUSPENDED; SCRUB_BEGIN; SCRUB_END; TRACK_SKIPPED_BACKWARDS; TRACK_SKIPPED_FORWARDS
 
 Spotify: Index(['ts', 'platform', 'ms_played', 'conn_country', 'ip_addr',
        'master_metadata_track_name', 'master_metadata_album_artist_name',
@@ -35,6 +34,21 @@ Spotify: Index(['ts', 'platform', 'ms_played', 'conn_country', 'ip_addr',
        'reason_end', 'shuffle', 'skipped', 'offline', 'offline_timestamp',
        'incognito_mode'],
       dtype='object')
+
+Apple end reasons: EXITED_APPLICATION; FAILED_TO_LOAD; MANUALLY_SELECTED_PLAYBACK_OF_A_DIFF_ITEM; NATURAL_END_OF_TRACK; NOT_APPLICABLE; OTHER; PLAYBACK_MANUALLY_PAUSED; PLAYBACK_SUSPENDED; SCRUB_BEGIN; SCRUB_END; TRACK_SKIPPED_BACKWARDS; TRACK_SKIPPED_FORWARDS
+Apple | Spotify
+EXITED_APPLICATION | 
+FAILED_TO_LOAD | 
+MANUALLY_SELECTED_PLAYBACK_OF_A_DIFF_ITEM |
+NATURAL_END_OF_TRACK |
+NOT_APPLICABLE |
+OTHER |
+PLAYBACK_MANUALLY_PAUSED |
+PLAYBACK_SUSPENDED |
+SCRUB_BEGIN |
+SCRUB_END |
+TRACK_SKIPPED_BACKWARDS |
+TRACK_SKIPPED_FORWARDS |
 
 1. Datetime
 1. Day name
