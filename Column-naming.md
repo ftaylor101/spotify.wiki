@@ -47,3 +47,4 @@ Spotify: Index(['ts', 'platform', 'ms_played', 'conn_country', 'ip_addr',
 1. Genre
 1. Platform
 1. Milliseconds played
+1. End reason
