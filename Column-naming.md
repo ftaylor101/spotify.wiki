@@ -39,18 +39,32 @@ Apple end reasons: EXITED_APPLICATION; FAILED_TO_LOAD; MANUALLY_SELECTED_PLAYBAC
 
 Spotify end reasons: Backbtn, Endplay, Fwdbtn, Logout, Remote, Switched-to-video, Trackdone, Trackerror, Unexpected-exit, Unexpected-exit-while-paused, Unknown
 
+End reasons:
+* EXITED_APPLICATION = logout -> logout
+* FAILED_TO_LOAD = Trackerror -> track_error
+* MANUALLY_SELECTED_PLAYBACK_OF_A_DIFF_ITEM = nothing spotify -> selected_diff_item
+* nothing in apple = Switched-to-video -> switched_to_video
+* NATURAL_END_OF_TRACK = Trackdone -> track_done
+* NOT_APPLICABLE, OTHER = Unknown -> unknown
+* PLAYBACK_MANUALLY_PAUSED = Endplay -> pause
+* 
 
-1. Datetime
-1. Day name
-1. Day number
-1. Month number
-1. Year
-1. Hour
-1. Artist
-1. Album name
-1. Song name
-1. Song and Artist name
-1. Genre
-1. Platform
-1. Milliseconds played
-1. End reason
+
+1. Datetime [pandas datetime]
+1. Day name [str]
+1. Day number [int]
+1. Month number [int]
+1. Year [int]
+1. Hour [int]
+1. Artist [str]
+1. Album name [str]
+1. Song name [str]
+1. Song and Artist name [str]
+1. Genre [str]
+1. Platform [str]
+1. Milliseconds played [int]
+1. End reason [Choice of: ]
+1. Shuffle [Choice of: On, Off, Unknown]
+1. Country [str: the whole name]
+1. Latitude [Float or NaN]
+1. Longitude [Float or NaN]
