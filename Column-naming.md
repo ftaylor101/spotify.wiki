@@ -36,6 +36,7 @@ Spotify: Index(['ts', 'platform', 'ms_played', 'conn_country', 'ip_addr',
       dtype='object')
 
 Apple end reasons: EXITED_APPLICATION; FAILED_TO_LOAD; MANUALLY_SELECTED_PLAYBACK_OF_A_DIFF_ITEM; NATURAL_END_OF_TRACK; NOT_APPLICABLE; OTHER; PLAYBACK_MANUALLY_PAUSED; PLAYBACK_SUSPENDED; SCRUB_BEGIN; SCRUB_END; TRACK_SKIPPED_BACKWARDS; TRACK_SKIPPED_FORWARDS
+Spotify end reasons: Backbtn, Endplay, Fwdbtn, Logout, Remote, Switched-to-video, Trackdone, Trackerror, Unexpected-exit, Unexpected-exit-while-paused, Unknown
 
 
 1. Datetime
