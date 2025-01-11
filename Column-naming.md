@@ -64,7 +64,7 @@ End reasons:
 1. Album name [str]
 1. Song name [str]
 1. Song and Artist name [str]
-1. Genre [str]
+1. Genre [List[str]]
 1. Platform [str]
 1. Milliseconds played [int]
 1. End reason [Choice of: ]
